@@ -1,5 +1,5 @@
 # Project Responsive Web Design using Bootstrap
-## Date:
+## Date:07/12/2026
 
 ## AIM:
 To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
@@ -347,6 +347,9 @@ index.html
 ```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 134158" src="https://github.com/user-attachments/assets/e2485307-5e12-4d00-ad16-5336c71aae1f" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 134210" src="https://github.com/user-attachments/assets/08e01390-4890-4d1c-b9c7-c70b9525488c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 134216" src="https://github.com/user-attachments/assets/e3a04996-7f38-4a41-87f6-5d1e7fe49ecf" />
 
 
 ## RESULT:
